@@ -117,6 +117,18 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,245,2
 .phil-core .big{font-family:var(--serif);font-size:clamp(20px,3.4vw,27px);line-height:1.8}
 /* services */
 .svc-list{border-top:1px solid var(--line)}
+.svc-group{display:flex;align-items:baseline;gap:14px;margin:36px 0 2px;padding:0 10px}
+.svc-group:first-child{margin-top:8px}
+.svc-group h3{font-family:"Noto Serif JP",serif;font-size:23px;font-weight:700;color:#0C2E25;letter-spacing:.1em;white-space:nowrap}
+.svc-group .dept-en{font-size:11.5px;letter-spacing:.22em;color:#C9A24A;font-weight:700}
+.svc-group .dept-lead{font-size:13px;color:#66707a;margin-left:auto;text-align:right}
+@media(max-width:640px){.svc-group{flex-wrap:wrap}.svc-group .dept-lead{margin-left:0;text-align:left;width:100%}}
+.koshi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.koshi-item{border:1px solid var(--line);background:var(--paper);padding:22px 20px}
+.koshi-item h3{font-family:"Noto Serif JP",serif;font-size:17.5px;color:#0C2E25;margin-bottom:10px;line-height:1.5}
+.koshi-item p{font-size:13.5px;line-height:1.9;color:#4a545e}
+.koshi-note{margin-top:20px;font-size:13.5px;color:#4a545e;line-height:1.9}
+@media(max-width:820px){.koshi-grid{grid-template-columns:1fr}}
 .svc{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:24px 10px;border-bottom:1px solid var(--line);align-items:baseline;text-decoration:none;color:inherit;transition:background .25s}
 a.svc:hover{background:#f7efdd}
 a.svc:hover h3{color:var(--gold)}
@@ -429,13 +441,13 @@ footer .foot-sns a:hover{text-decoration:underline;text-underline-offset:4px}
   <div class="nav">
     <a class="brand" href="#top"><b>HidamaRi</b><span>原田陽香 ｜ 判断設計士</span></a>
     <nav class="nav-links">
-      <a href="#kadai">課題</a><a href="#rinen">理念</a><a href="#service">サービス</a><a href="#page-seisaku">ページ制作</a><a href="https://lin.ee/QQdgxbk" target="_blank" rel="noopener">HodoKu</a><a href="#taiken">体験</a><a href="#jisseki">実績</a><a href="voices.html">お客様の声</a><a href="#profile">プロフィール</a><a href="https://www.instagram.com/hidamari.haruka/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#kadai">課題</a><a href="#rinen">理念</a><a href="#service">サービス</a><a href="#page-seisaku">ページ制作</a><a href="https://lin.ee/QQdgxbk" target="_blank" rel="noopener">HodoKu</a><a href="#taiken">体験</a><a href="#jisseki">実績</a><a href="#koshi">講師</a><a href="voices.html">お客様の声</a><a href="#profile">プロフィール</a><a href="https://www.instagram.com/hidamari.haruka/" target="_blank" rel="noopener">Instagram</a>
       <a class="nav-cta" href="https://lin.ee/prKvQ6G" target="_blank" rel="noopener">公式LINE</a>
     </nav>
     <button id="burger" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
   <div id="mmenu">
-    <a href="#kadai">課題</a><a href="#rinen">理念</a><a href="#service">サービス</a><a href="#page-seisaku">ページ制作</a><a href="https://lin.ee/QQdgxbk" target="_blank" rel="noopener">HodoKu</a><a href="#taiken">体験セッション</a><a href="#jisseki">実績</a><a href="voices.html">お客様の声</a><a href="#profile">プロフィール</a><a href="https://lin.ee/prKvQ6G" target="_blank" rel="noopener">公式LINE</a><a href="https://www.instagram.com/hidamari.haruka/" target="_blank" rel="noopener">Instagram</a>
+    <a href="#kadai">課題</a><a href="#rinen">理念</a><a href="#service">サービス</a><a href="#page-seisaku">ページ制作</a><a href="https://lin.ee/QQdgxbk" target="_blank" rel="noopener">HodoKu</a><a href="#taiken">体験セッション</a><a href="#jisseki">実績</a><a href="#koshi">講師</a><a href="voices.html">お客様の声</a><a href="#profile">プロフィール</a><a href="https://lin.ee/prKvQ6G" target="_blank" rel="noopener">公式LINE</a><a href="https://www.instagram.com/hidamari.haruka/" target="_blank" rel="noopener">Instagram</a>
   </div>
 </header>
 
@@ -526,17 +538,40 @@ footer .foot-sns a:hover{text-decoration:underline;text-underline-offset:4px}
     <div class="sec-head reveal">
       <p class="sec-label">SERVICE</p>
       <h2 class="sec-title">事業・サービス</h2>
-      <p class="sec-lead">入口は体験から。状態に合わせて、段階を選べます。</p>
+      <p class="sec-lead">入口は体験から。サービスは「空間・心・思考」の3部門です。整える場所が違っても、目指すのは同じ「考える時間を取り戻す」こと。状態に合わせて、段階を選べます。</p>
     </div>
     <div class="svc-list reveal">
+      <div class="svc-group"><h3>入口</h3><span class="dept-en">TRIAL</span><span class="dept-lead">まず60分、3部門を一連で体験</span></div>
+      <a class="svc" href="#taiken"><h3>体験セッション</h3><div class="price">¥4,000<small>年内価格／定価 ¥5,000</small></div><p>利き脳診断から始まり、自己理解、ワンコーナーお片付けまでを一連で体験。60分で、自分の判断の癖と詰まりの入口が見えます。</p><span class="svc-go">申し込みへ →</span></a>
+      <div class="svc-group"><h3>空間部門</h3><span class="dept-en">SPACE</span><span class="dept-lead">モノと場所を整える</span></div>
+      <a class="svc" href="#taiken"><h3>お片付けサポート（オンラインの整理整頓）</h3><div class="price">¥30,000</div><p>空間の整理から入るサポート。「オンラインの整理整頓」はZoom 2回＋その間の文章サポートで、デスク・書類・店舗の一角など、ワンコーナーから整えます。片付く仕組みまで作るので、リバウンドしにくいのが特長です。リアルな訪問サポートは交通費別途、オンラインは全国対応です。</p><span class="svc-go">まずは体験から →</span></a>
+      <div class="svc-group"><h3>心部門</h3><span class="dept-en">HEART</span><span class="dept-lead">気持ちと自己理解を整える</span></div>
+      <a class="svc" href="#taiken"><h3>自己理解と心の整理</h3><div class="price">体験セッション内で実施</div><p>幼少期の記憶から紐解く自己理解を通して、「なぜかいつも同じところで止まる」の奥にある気持ちを言葉にします。体験セッションの中で、利き脳診断・お片付けと一連で体験できます。また、3人のコンシェルジュで運営する整えラウンジ「トト・ノ・エール」（毎週月曜21:00）でも、心を整える時間を届けています。</p><span class="svc-go">体験セッションへ →</span></a>
+      <div class="svc-group"><h3>思考部門</h3><span class="dept-en">THINKING</span><span class="dept-lead">判断の基準を設計する</span></div>
       <a class="svc" href="https://haruchomo60-sudo.github.io/origin/sekkeisho.pdf" target="_blank" rel="noopener"><h3>あなたの判断設計書（無料版）</h3><div class="price">無料</div><p>自分の「いま」を書き出して見える化する、セルフ記入式のシート（A5・8ページ）です。書き終わったら、個別面談で一緒に読み解きます。</p><span class="svc-go">PDFを受け取る →</span></a>
       <a class="svc" href="https://lin.ee/QQdgxbk" target="_blank" rel="noopener"><h3>HodoKu（思考のコンシェルジュ）</h3><div class="price">月¥3,000<small>最初の1か月は無料</small></div><p>100の質問に答えながら、自分の「判断の基準」を言葉にしていくオンラインサービス。対面なしで、自分のペースで「まず触ってみる」ところから始められます。</p><span class="svc-go">HodoKuをはじめる →</span></a>
-      <a class="svc" href="#taiken"><h3>体験セッション</h3><div class="price">¥4,000<small>年内価格／定価 ¥5,000</small></div><p>利き脳診断から始まり、自己理解、ワンコーナーお片付けまでを一連で体験。60分で、自分の判断の癖と詰まりの入口が見えます。</p><span class="svc-go">申し込みへ →</span></a>
       <a class="svc" href="#sekkeisho-honkaku"><h3>あなたの判断設計書（本格版）</h3><div class="price">¥33,000</div><p>体験で見えた詰まりをもとに、自分の判断基準を一冊にまとめる作成セッション（60分）と、冊子のお渡しです。</p><span class="svc-go">詳しく見る →</span></a>
       <a class="svc" href="#program-3months"><h3>判断と行動を整える<br>3か月プログラム</h3><div class="price">¥330,000</div><p>判断の基準を設計し、一人で抱えない仕組みまで整える、HidamaRiの核となるプログラムです。</p><span class="svc-go">詳しく見る →</span></a>
-      <a class="svc" href="#taiken"><h3>お片付けサポート</h3><div class="price">要相談</div><p>空間の整理から入るサポート。リアルな訪問サポートは交通費別途、オンラインは全国対応です。</p><span class="svc-go">まずは体験から →</span></a>
       <a class="svc" href="#page-seisaku"><h3>oRiginページ作成</h3><div class="price">¥100,000<small>＋管理保守 ¥3,000／月</small></div><p>その人の原点から設計するブランディングページ。一般経営者向けの単品メニューです。</p><span class="svc-go">制作ページを見る →</span></a>
     </div>
+  </div>
+</section>
+
+<!-- ============ 講演・セミナー講師 ============ -->
+<section class="sec" id="koshi" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">LECTURE</p>
+      <h2 class="sec-title">講演・セミナー講師</h2>
+      <p class="sec-lead">企業研修、経営者団体、学校などで、「判断」と「整理」をテーマにお話しします。</p>
+    </div>
+    <div class="koshi-grid reveal">
+      <div class="koshi-item"><h3>判断の基準を、言葉にする</h3><p>AIに相談する前に、自分の判断基準を言葉で言えますか。AI時代にこそ要る「判断設計」の考え方を、経営者・管理職向けにお伝えします。</p></div>
+      <div class="koshi-item"><h3>余白は、待つものではなく設計するもの</h3><p>休むのが怖い一人経営者へ。時間・空間・心の余白を「設計」して、詰め込み経営から抜け出す話です。</p></div>
+      <div class="koshi-item"><h3>空間・心・思考の整理</h3><p>片付けから始める、仕事と暮らしの整え方。職場の環境改善や、チームの「詰まり」解消にもつながる内容です。</p></div>
+    </div>
+    <p class="koshi-note reveal">対象は企業・団体・学校など。時間や形式（講演／ワークショップ／オンライン可）はご相談ください。</p>
+    <div class="reveal" style="margin-top:16px"><a class="btn btn-gold" href="https://lin.ee/prKvQ6G" target="_blank" rel="noopener">講師のご依頼・ご相談は公式LINEへ</a></div>
   </div>
 </section>
 
