@@ -96,6 +96,8 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,245,2
 .diag h2{font-size:clamp(23px,4vw,32px);color:#fdf6e7}
 .diag h2 .br-sp{display:none}
 @media(max-width:640px){.diag h2 .br-sp{display:block}.diag h2{line-height:1.65;letter-spacing:.02em}}
+.gateway h2 .br-sp2{display:none}
+@media(max-width:640px){.gateway h2 .br-sp2{display:block}}
 .diag .d-lead{color:#d8c9a8;font-size:14.5px;margin-top:10px;max-width:560px}
 .checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
 .check{display:flex;gap:12px;align-items:flex-start;text-align:left;background:rgba(255,252,246,.06);border:1px solid rgba(245,238,218,.25);color:#f3ead6;border-radius:12px;padding:16px;cursor:pointer;font-family:var(--sans);font-size:14.5px;line-height:1.7;min-height:56px;width:100%}
@@ -1031,7 +1033,7 @@ footer .foot-sns a:hover{text-decoration:underline;text-underline-offset:4px}
 <!-- ============ GATEWAY ============ -->
 <section class="gateway" id="gateway">
   <div class="g-stars"><div class="stars" data-density="10" style="position:absolute;inset:0"></div></div>
-  <h2>ここから先は、仕事の話ではありません。<br>なぜ私がこの仕事をしているのか、<br>その源流の話です。</h2>
+  <h2>ここから先は、<br class="br-sp2">仕事の話ではありません。<br>なぜ私がこの仕事をしているのか、<br>その源流の話です。</h2>
   <p class="g-sub">読むかどうかは、あなたが選んでください。</p>
   <div class="g-btns">
     <a class="btn btn-light" href="#descent">源流を読む ↓</a>
